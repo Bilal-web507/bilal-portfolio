@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d1423" />
+  <meta name="description" content="Muhammad Bilal, Web Developer skilled in HTML, CSS, JavaScript, WordPress, PHP and website speed optimization." />
+  <title>Muhammad Bilal | Web Developer</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--bg:#0d1423;--panel:#111c2e;--cyan:#08a8c9;--cyan2:#17c8e8;--btn:#067f9a;--btn-hover:#056a82;--white:#f7f9fc;--muted:#a8b4c5;--line:rgba(255,255,255,.09);--shadow:0 0 32px rgba(0,190,225,.25)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--white);line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    :focus-visible{outline:3px solid var(--cyan2);outline-offset:3px;border-radius:6px}
+    .container{width:min(1160px,90%);margin:auto}
+    .site-header{height:82px;position:fixed;inset:0 0 auto;z-index:1000;background:rgba(13,20,35,.88);backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:.3s}
+    .site-header.scrolled{border-color:var(--line);box-shadow:0 8px 30px rgba(0,0,0,.18)}
+    .nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:1.55rem;font-weight:800;letter-spacing:.02em}
+    .brand span{color:var(--cyan);text-shadow:0 0 15px rgba(8,168,201,.6)}
+    .nav-links{display:flex;gap:clamp(18px,3vw,36px);align-items:center}
+    .nav-links a{font-size:.88rem;font-weight:700;color:#e8edf5;position:relative;transition:color .25s}
+    .nav-links a:after{content:"";position:absolute;left:0;bottom:-9px;width:0;height:2px;background:var(--cyan);transition:width .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--cyan2)}
+    .nav-links a:hover:after,.nav-links a.active:after{width:100%}
+    .menu-toggle{display:none;background:none;border:0;color:white;font-size:1.45rem;cursor:pointer;padding:8px}
+    section{padding:110px 0;position:relative}
+    .hero{min-height:100vh;min-height:100svh;padding:130px 0 70px;display:flex;align-items:center}
+    .hero-grid{display:grid;grid-template-columns:.95fr 1.2fr;align-items:center;gap:clamp(55px,9vw,130px)}
+    .photo-wrap{width:min(360px,100%);aspect-ratio:.86;position:relative;margin:0 auto;isolation:isolate}
+    .photo-wrap:before,.photo-wrap:after{content:"";position:absolute;inset:0;border-radius:12px;z-index:-1}
+    .photo-wrap:before{background:linear-gradient(135deg,#16c7f0,#0877d1);transform:rotate(10deg);box-shadow:var(--shadow);animation:floatCard 6s ease-in-out infinite}
+    .photo-wrap:after{inset:12px -13px -12px 13px;border:2px solid rgba(23,200,232,.55);transform:rotate(-5deg);filter:drop-shadow(0 0 12px rgba(8,168,201,.35))}
+    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 30%;border-radius:12px;display:block;box-shadow:0 20px 55px rgba(0,0,0,.35)}
+    .initials{display:none;width:100%;height:100%;place-items:center;border-radius:12px;background:linear-gradient(135deg,#183c58,#08a8c9);font-size:4.5rem;font-weight:800;letter-spacing:-.04em}
+    .photo-wrap.no-photo .initials{display:grid}
+    .eyebrow{color:var(--cyan2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:15px}
+    h1{font-size:clamp(2.35rem,4.4vw,4.15rem);line-height:1.12;letter-spacing:-.045em;margin-bottom:22px}
+    .accent{color:var(--cyan);text-shadow:0 0 18px rgba(8,168,201,.42)}
+    .hero-copy p{color:#d5deeb;font-size:1.05rem;max-width:650px;margin-bottom:28px}
+    .actions{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 25px;border-radius:999px;background:var(--btn);color:white;font-weight:700;border:0;cursor:pointer;box-shadow:0 0 24px rgba(8,168,201,.3);transition:transform .25s,box-shadow .25s,background .25s}
+    .btn:hover:not(:disabled){transform:translateY(-4px);background:var(--btn-hover);box-shadow:0 10px 32px rgba(8,168,201,.4)}
+    .btn:disabled{opacity:.7;cursor:not-allowed}
+    .btn-outline{background:transparent;border:1px solid rgba(23,200,232,.55);box-shadow:none}
+    .btn-outline:hover{background:rgba(8,168,201,.14);box-shadow:var(--shadow)}
+    .socials{display:flex;gap:19px;margin-top:29px}
+    .socials a{color:#8391a5;font-size:1.3rem;transition:.25s}
+    .socials a:hover{color:var(--cyan2);transform:translateY(-4px)}
+    .section-heading{text-align:center;margin-bottom:58px}
+    .section-heading .eyebrow{margin-bottom:8px}
+    .section-heading h2{font-size:clamp(2rem,3.3vw,3rem);line-height:1.2}
+    .section-heading p{color:var(--muted);margin-top:10px}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}
+    .about-copy p{color:#c6d0df;margin-bottom:17px}
+    .about-points{list-style:none;display:grid;gap:13px;margin:24px 0}
+    .about-points li{display:flex;gap:13px;color:#dce5f0}
+    .about-points i{color:var(--cyan);margin-top:6px}
+    .about-art{background:linear-gradient(145deg,#172940,#101a2a);border:1px solid var(--line);border-radius:20px;padding:25px;min-height:300px;display:grid;place-items:center;position:relative;overflow:hidden}
+    .about-art:before{content:"";position:absolute;width:220px;height:220px;background:var(--cyan);filter:blur(100px);opacity:.17;right:-50px;top:-70px}
+    .code-window{width:100%;background:#0b1320;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25);position:relative}
+    .window-bar{height:35px;background:#1a2a40;display:flex;align-items:center;gap:7px;padding:0 13px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#f06b6b}.dot:nth-child(2){background:#e8bd58}.dot:nth-child(3){background:#54c58a}
+    .code-lines{padding:23px 20px;color:#c6d7e9;font:.88rem/2.05 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;white-space:nowrap}
+    .code-lines .blue{color:#29c6e8}.code-lines .green{color:#9cda9a}.code-lines .pink{color:#e69ac5}
+    .skills{background:linear-gradient(180deg,transparent,rgba(20,34,56,.55),transparent)}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .skill-card{padding:27px 24px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025);transition:transform .3s,border-color .3s,background .3s}
+    .skill-card:hover{transform:translateY(-8px);border-color:rgba(23,200,232,.5);background:rgba(8,168,201,.07)}
+    .skill-icon{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:rgba(255,255,255,.07);margin-bottom:18px;font-size:1.45rem}
+    .skill-card h3{font-size:1.05rem;margin-bottom:7px}
+    .skill-card p{color:var(--muted);font-size:.9rem}
+    .hire-panel{padding:48px;border:1px solid rgba(23,200,232,.25);border-radius:22px;background:radial-gradient(circle at 85% 15%,rgba(8,168,201,.18),transparent 35%),#111d30;text-align:center}
+    .hire-panel h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:12px}
+    .hire-panel p{color:var(--muted);max-width:650px;margin:0 auto 25px}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}
+    .contact-info,.contact-form{padding:30px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.025)}
+    .contact-info h3,.contact-form h3{font-size:1.25rem;margin-bottom:20px}
+    .contact-item{display:flex;align-items:center;gap:14px;margin:19px 0;color:#dce5f0;overflow-wrap:anywhere}
+    .contact-item i{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;background:rgba(8,168,201,.13);color:var(--cyan2);border-radius:12px}
+    .contact-item small{display:block;color:var(--muted);font-size:.75rem}
+    .contact-form{display:grid;gap:14px;align-content:start}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    input,textarea{width:100%;background:#0c1626;border:1px solid var(--line);border-radius:10px;padding:14px;color:white;font:inherit;outline:none;transition:border-color .2s,box-shadow .2s}
+    input:focus,textarea:focus{border-color:var(--cyan2);box-shadow:0 0 0 3px rgba(23,200,232,.2)}
+    textarea{min-height:140px;resize:vertical}
+    .form-note{color:var(--muted);font-size:.82rem}
+    .form-note.success{color:#54c58a}
+    .form-note.error{color:#f06b6b}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .js .reveal{opacity:0;transform:translateY(32px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+    .js .reveal.left{transform:translateX(-38px)}
+    .js .reveal.right{transform:translateX(38px)}
+    .js .reveal.visible{opacity:1;transform:translate(0,0)}
+    .delay-1{transition-delay:.12s!important}.delay-2{transition-delay:.24s!important}
+        .typed-cursor{display:inline-block;color:var(--cyan2);font-weight:400;margin-left:3px;animation:blinkCursor .85s infinite}
+    @keyframes blinkCursor{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.typed-cursor{animation:none}}
+    @keyframes floatCard{0%,100%{transform:rotate(10deg) translateY(0)}50%{transform:rotate(10deg) translateY(-12px)}}
+    @media(max-width:850px){.hero-grid{gap:55px;grid-template-columns:.85fr 1.15fr}.photo-wrap{width:min(300px,100%)}.about-grid{gap:35px}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){
+      .site-header{height:72px}.brand{font-size:1.25rem}.menu-toggle{display:block}
+      .nav-links{position:absolute;top:72px;left:0;right:0;background:#101a2a;border-bottom:1px solid var(--line);padding:18px 5%;display:none;flex-direction:column;align-items:flex-start;gap:17px}
+      .nav-links.open{display:flex}.nav-links a:after{display:none}
+      section{padding:82px 0}.hero{padding-top:120px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:55px;text-align:center}
+      .photo-wrap{width:min(270px,75%)}.hero-copy p{margin-left:auto;margin-right:auto}.actions,.socials{justify-content:center}
+      .about-grid,.contact-grid{grid-template-columns:1fr}.about-art{min-height:250px}
+      .skill-grid{grid-template-columns:1fr}.hire-panel{padding:35px 22px}.form-row{grid-template-columns:1fr}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+      .js .reveal,.js .reveal.left,.js .reveal.right,.js .reveal.visible{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">MUHAMMAD <span>BILAL</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="active">HOME</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#cv">CV</a><a href="#hire">HIRE ME</a><a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="photo-wrap reveal left" id="photoWrap">
+          <img class="profile-photo" id="profilePhoto" src="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEbJZsG5u9F_HYls6HYevMHrnl79oxLZnCueXv2jEtmcCSQ73Kik5XHzcDbPGvh9EgPnyzeCMF-jH80E7dnj0qT&_nc_ohc=OthW4tnFXgQQ7kNvwF9i5Jn&_nc_oc=AdpO3oEDXnLQvFOZf5VcGA-WFnVohxLeGzQVUTM6HNLa_Vk-DX42RWNW5A5_Ip8cK7A&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=kq1IqWYJ4h5qApIpc3dSeA&_nc_ss=7b2a8&oh=00_AQTkQtSql6T2TWmAw6_P_rrE3G6fxBPEfjLSNOrvAqXlbA&oe=6B0615E0" data-fallback="photo.jpg" alt="Portrait of Muhammad Bilal" referrerpolicy="no-referrer" width="360" height="419">
+          <div class="initials" aria-hidden="true">MB</div>
+        </div>
+        <div class="hero-copy reveal right">
+          <div class="eyebrow">Hello, I'm Muhammad Bilal</div>
+          <h1>I'm a <span class="accent" id="typedRole">Web Developer</span><span class="typed-cursor" aria-hidden="true">|</span></h1>
+          <p>I build responsive, user-friendly websites using HTML, CSS, JavaScript, WordPress and PHP. I also focus on improving website speed and performance.</p>
+          <div class="actions">
+            <a class="btn" href="./Muhammad_Bilal_Javed_Resume.pdf" download="Muhammad_Bilal_Javed_Resume.pdf"><i class="fa-solid fa-download"></i> Download CV</a>
+            <a class="btn btn-outline" href="#contact">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/muhammad-bilal-javed-919517308" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:bilaljaved9485@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+923099485193" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">Get to know me</div><h2>About <span class="accent">Me</span></h2><p>A little introduction</p></div>
+        <div class="about-grid">
+          <div class="about-copy reveal left">
+            <p>I'm Muhammad Bilal, a web developer with 2 years and 7 months of experience as a Website QA Tester. I enjoy building clean, responsive websites that are easy to use and work smoothly across devices.</p>
+            <ul class="about-points">
+              <li><i class="fa-solid fa-caret-right"></i><span>Build responsive interfaces with HTML and CSS.</span></li>
+              <li><i class="fa-solid fa-caret-right"></i><span>Add interactive functionality using JavaScript.</span></li>
+              <li><i class="fa-solid fa-caret-right"></i><span>Create and manage websites with WordPress and PHP.</span></li>
+              <li><i class="fa-solid fa-caret-right"></i><span>Improve loading speed and overall website performance.</span></li>
+            </ul>
+            <a class="btn to-contact" href="#contact" data-subject="Let's talk">Let's Talk <i class="fa-regular fa-paper-plane"></i></a>
+          </div>
+          <div class="about-art reveal right">
+            <div class="code-window">
+              <div class="window-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+              <div class="code-lines">
+                <div><span class="pink">const</span> developer = {</div>
+                <div>&nbsp;&nbsp;name: <span class="green">'Muhammad Bilal'</span>,</div>
+                <div>&nbsp;&nbsp;role: <span class="green">'Web Developer'</span>,</div>
+                <div>&nbsp;&nbsp;skills: [</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="blue">'HTML'</span>, <span class="blue">'CSS'</span>, <span class="blue">'JavaScript'</span>,</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="blue">'WordPress'</span>, <span class="blue">'PHP'</span></div>
+                <div>&nbsp;&nbsp;]</div><div>};</div>
+                <div><span class="pink">console</span>.log(developer); <span class="green">// Let's build!</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">What I work with</div><h2>My <span class="accent">Skills</span></h2><p>Technologies and services I use to build better websites</p></div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" style="color:#e34f26"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML</h3>
+            <p>Semantic page structure and accessible content.</p>
+          </article>
+          <article class="skill-card reveal delay-1">
+            <div class="skill-icon" style="color:#264de4"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS</h3>
+            <p>Responsive layouts, styling and polished interfaces.</p>
+          </article>
+          <article class="skill-card reveal delay-2">
+            <div class="skill-icon" style="color:#f7df1e"><i class="fa-brands fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <p>Interactive features and dynamic user experiences.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon" style="color:#21759b"><i class="fa-brands fa-wordpress"></i></div>
+            <h3>WordPress</h3>
+            <p>Website setup, customization and content management.</p>
+          </article>
+          <article class="skill-card reveal delay-1">
+            <div class="skill-icon" style="color:#8892bf"><i class="fa-brands fa-php"></i></div>
+            <h3>PHP</h3>
+            <p>Server-side fundamentals and dynamic website functionality.</p>
+          </article>
+          <article class="skill-card reveal delay-2">
+            <div class="skill-icon" style="color:#17c8e8"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3>Website Speed Optimization</h3>
+            <p>Performance improvements for faster-loading websites.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" style="padding-bottom:30px">
+      <div class="container">
+        <div class="hire-panel reveal">
+          <div class="eyebrow">My resume</div>
+          <h2>Download My <span class="accent">CV</span></h2>
+          <p>Work history, education and skills in one PDF.</p>
+          <div class="actions" style="justify-content:center">
+            <a class="btn" href="./Muhammad_Bilal_Javed_Resume.pdf" download="Muhammad_Bilal_Javed_Resume.pdf"><i class="fa-solid fa-download"></i> Download CV</a>
+            <a class="btn btn-outline" href="./Muhammad_Bilal_Javed_Resume.pdf" target="_blank" rel="noopener noreferrer">View online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hire" style="padding-top:60px">
+      <div class="container">
+        <div class="hire-panel reveal">
+          <div class="eyebrow">Have a project in mind?</div>
+          <h2>Let's Build Something <span class="accent">Great Together</span></h2>
+          <p>Looking for a motivated web developer for your website or next project? Let's discuss what you have in mind.</p>
+          <a class="btn to-contact" href="#contact" data-subject="Let's work together">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">Get in touch</div><h2>Contact <span class="accent">Me</span></h2><p>Have a question or an opportunity? I'd be happy to hear from you.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info reveal left">
+            <h3>Contact Details</h3>
+            <a class="contact-item" href="mailto:bilaljaved9485@gmail.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>bilaljaved9485@gmail.com</span></a>
+            <a class="contact-item" href="tel:+923099485193"><i class="fa-solid fa-phone"></i><span><small>Phone</small>+92 309 9485193</span></a>
+            <a class="contact-item" href="https://www.linkedin.com/in/muhammad-bilal-javed-919517308" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span><small>LinkedIn</small>Connect with me</span></a>
+          </div>
+          <form class="contact-form reveal right" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <input name="name" placeholder="Your name" aria-label="Your name" required>
+              <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+            </div>
+            <input name="subject" placeholder="Subject" aria-label="Subject" required>
+            <textarea name="message" placeholder="Your message..." aria-label="Your message" required></textarea>
+            <button class="btn" type="submit" id="sendBtn">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite">Your message goes straight to my inbox.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>&copy; <span id="year"></span> Muhammad Bilal. All rights reserved.</span><a href="#home">Back to top &uarr;</a></div></footer>
+
+  <script>
+    const typedRole = document.getElementById('typedRole');
+    const roles = ['Web Developer', 'WordPress Developer', 'Speed Optimizer'];
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (typedRole && !prefersReducedMotion) {
+      let roleIdx = 0;
+      let charIdx = roles[0].length;
+      let deleting = false;
+
+      function tickTyping() {
+        const current = roles[roleIdx];
+        if (!deleting) {
+          charIdx++;
+          typedRole.textContent = current.slice(0, charIdx);
+          if (charIdx === current.length) {
+            deleting = true;
+            setTimeout(tickTyping, 1600);
+            return;
+          }
+          setTimeout(tickTyping, 95);
+        } else {
+          charIdx--;
+          typedRole.textContent = current.slice(0, charIdx);
+          if (charIdx === 0) {
+            deleting = false;
+            roleIdx = (roleIdx + 1) % roles.length;
+            setTimeout(tickTyping, 320);
+            return;
+          }
+          setTimeout(tickTyping, 55);
+        }
+      }
+
+      setTimeout(() => {
+        deleting = true;
+        tickTyping();
+      }, 1600);
+    }
+
+    const header = document.getElementById('header');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const navItems = [...document.querySelectorAll('.nav-links a')];
+    const setIcon = open => { menuToggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>'; };
+    const closeMenu = () => { navLinks.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); setIcon(false); };
+
+    menuToggle.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(opened));
+      setIcon(opened);
+    });
+    navItems.forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+    document.addEventListener('click', e => { if (!header.contains(e.target)) closeMenu(); });
+
+    const photo = document.getElementById('profilePhoto');
+    const photoWrap = document.getElementById('photoWrap');
+    function photoFailed() {
+      if (photo.dataset.fallback && !photo.dataset.tried) {
+        photo.dataset.tried = '1';
+        photo.src = photo.dataset.fallback;
+      } else {
+        photo.remove();
+        photoWrap.classList.add('no-photo');
+      }
+    }
+    photo.addEventListener('error', photoFailed);
+    if (photo.complete && photo.naturalWidth === 0) photoFailed();
+
+    const cleanup = el => el.classList.remove('reveal', 'visible', 'left', 'right', 'delay-1', 'delay-2');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        el.classList.add('visible');
+        observer.unobserve(el);
+        const done = () => cleanup(el);
+        el.addEventListener('transitionend', e => { if (e.target === el && e.propertyName === 'opacity') done(); }, { once: true });
+        setTimeout(done, 1400);
+      });
+    }, { threshold: 0.14 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const sections = [...document.querySelectorAll('main section[id]')];
+    function setActive(id) { navItems.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id)); }
+    function onScroll() {
+      header.classList.toggle('scrolled', window.scrollY > 25);
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      if (atBottom) { setActive(sections[sections.length - 1].id); return; }
+      let current = sections[0].id;
+      sections.forEach(s => { if (s.getBoundingClientRect().top <= window.innerHeight * 0.4) current = s.id; });
+      setActive(current);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('.to-contact').forEach(a => a.addEventListener('click', () => {
+      document.querySelector('#contactForm [name="subject"]').value = a.dataset.subject;
+      setTimeout(() => document.querySelector('#contactForm [name="name"]').focus({ preventScroll: true }), 700);
+    }));
+
+    /* Open WhatsApp with pre-filled message on submit */
+    const WHATSAPP_PHONE = '923099485193';
+    const form = document.getElementById('contactForm');
+    const note = document.getElementById('formNote');
+    const sendBtn = document.getElementById('sendBtn');
+
+    if (note) {
+      note.textContent = 'Clicking Send Message opens WhatsApp with your message ready to send.';
+    }
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const d = new FormData(form);
+      const name = String(d.get('name') || '').trim();
+      const email = String(d.get('email') || '').trim();
+      const subject = String(d.get('subject') || '').trim();
+      const message = String(d.get('message') || '').trim();
+
+      const text = [
+        'Hello Muhammad Bilal, I have a message from your portfolio:',
+        '',
+        'Name: ' + name,
+        'Email: ' + email,
+        'Subject: ' + subject,
+        'Message: ' + message
+      ].join('\n');
+
+      const waUrl = 'https://wa.me/' + WHATSAPP_PHONE + '?text=' + encodeURIComponent(text);
+      const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      sendBtn.disabled = true;
+      sendBtn.innerHTML = 'Opening WhatsApp... <i class="fa-brands fa-whatsapp"></i>';
+      note.className = 'form-note success';
+      note.textContent = win
+        ? 'WhatsApp opened with your message pre-filled. Tap Send in WhatsApp to deliver it.'
+        : 'Pop-up blocked. Opening WhatsApp now...';
+
+      if (!win) {
+        window.location.href = waUrl;
+      }
+
+      form.reset();
+      setTimeout(() => {
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = 'Send Message <i class="fa-regular fa-paper-plane"></i>';
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
