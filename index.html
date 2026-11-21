@@ -379,7 +379,6 @@
     document.getElementById('year').textContent = new Date().getFullYear();
 
     document.querySelectorAll('.to-contact').forEach(a => a.addEventListener('click', () => {
-      document.querySelector('#contactForm [name="subject"]').value = a.dataset.subject;
       setTimeout(() => document.querySelector('#contactForm [name="name"]').focus({ preventScroll: true }), 700);
     }));
 
