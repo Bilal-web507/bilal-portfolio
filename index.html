@@ -38,7 +38,7 @@
     .photo-wrap:before,.photo-wrap:after{content:"";position:absolute;inset:0;border-radius:12px;z-index:-1}
     .photo-wrap:before{background:linear-gradient(135deg,#16c7f0,#0877d1);transform:rotate(10deg);box-shadow:var(--shadow);animation:floatCard 6s ease-in-out infinite}
     .photo-wrap:after{inset:12px -13px -12px 13px;border:2px solid rgba(23,200,232,.55);transform:rotate(-5deg);filter:drop-shadow(0 0 12px rgba(8,168,201,.35))}
-    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 30%;border-radius:12px;display:block;box-shadow:0 20px 55px rgba(0,0,0,.35)}
+    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:12px;display:block;box-shadow:0 20px 55px rgba(0,0,0,.35)}
     .initials{display:none;width:100%;height:100%;place-items:center;border-radius:12px;background:linear-gradient(135deg,#183c58,#08a8c9);font-size:4.5rem;font-weight:800;letter-spacing:-.04em}
     .photo-wrap.no-photo .initials{display:grid}
     .eyebrow{color:var(--cyan2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:15px}
@@ -137,7 +137,16 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="photo-wrap reveal left" id="photoWrap">
-          <img class="profile-photo" id="profilePhoto" src="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEbJZsG5u9F_HYls6HYevMHrnl79oxLZnCueXv2jEtmcCSQ73Kik5XHzcDbPGvh9EgPnyzeCMF-jH80E7dnj0qT&_nc_ohc=OthW4tnFXgQQ7kNvwF9i5Jn&_nc_oc=AdpO3oEDXnLQvFOZf5VcGA-WFnVohxLeGzQVUTM6HNLa_Vk-DX42RWNW5A5_Ip8cK7A&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=kq1IqWYJ4h5qApIpc3dSeA&_nc_ss=7b2a8&oh=00_AQTkQtSql6T2TWmAw6_P_rrE3G6fxBPEfjLSNOrvAqXlbA&oe=6B0615E0" data-fallback="photo.jpg" alt="Portrait of Muhammad Bilal" referrerpolicy="no-referrer" width="360" height="419">
+          <img
+            class="profile-photo"
+            id="profilePhoto"
+            src="./photo.jpg"
+            data-fallback="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHG28Luo_sIN5qUNu-FreQnrnl79oxLZnCueXv2jEtmcI7vyEEFJaJxHM-Pxgt3RiMfqcgB95mfxHTwBCQ6j7fi&_nc_ohc=2lcHyq97ZlUQ7kNvwH2-IZZ&_nc_oc=AdpO472vO4pTpa_cbZ7jkTSkVZf9dbdI3oGqay1M5cJdl3bnC1bN5IaEg95e2arZwOY&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=X-om52DAJ47c4cb5fO1sFA&_nc_ss=7b3a8&oh=00_AQVT3wg8QM-WheUnP1Z5EM1zEyJkcUOk1ro_zFpDdveagw&oe=6B2DA2E0"
+            alt="Portrait of Muhammad Bilal"
+            referrerpolicy="no-referrer"
+            width="360"
+            height="419"
+          >
           <div class="initials" aria-hidden="true">MB</div>
         </div>
         <div class="hero-copy reveal right">
@@ -255,185 +264,4 @@
 
     <section id="contact">
       <div class="container">
-        <div class="section-heading reveal"><div class="eyebrow">Get in touch</div><h2>Contact <span class="accent">Me</span></h2><p>Have a question or an opportunity? I'd be happy to hear from you.</p></div>
-        <div class="contact-grid">
-          <div class="contact-info reveal left">
-            <h3>Contact Details</h3>
-            <a class="contact-item" href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaved9485@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i><span><small>Email</small>bilaljaved9485@gmail.com</span></a>
-            <a class="contact-item" href="tel:+923099485193"><i class="fa-solid fa-phone"></i><span><small>Phone</small>+92 309 9485193</span></a>
-            <a class="contact-item" href="https://www.linkedin.com/in/muhammad-bilal-javed-919517308" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span><small>LinkedIn</small>Connect with me</span></a>
-          </div>
-          <form class="contact-form reveal right" id="contactForm">
-            <h3>Send a Message</h3>
-            <div class="form-row">
-              <input name="name" placeholder="Your name" aria-label="Your name" required>
-              <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
-            </div>
-            <input name="subject" placeholder="Subject" aria-label="Subject" required>
-            <textarea name="message" placeholder="Your message..." aria-label="Your message" required></textarea>
-            <button class="btn" type="submit" id="sendBtn">Send Message <i class="fa-regular fa-paper-plane"></i></button>
-            <p class="form-note" id="formNote" role="status" aria-live="polite">Your message goes straight to my inbox.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="container footer-inner"><span>&copy; <span id="year"></span> Muhammad Bilal. All rights reserved.</span><a href="#home">Back to top &uarr;</a></div></footer>
-
-  <script>
-    const typedRole = document.getElementById('typedRole');
-    const roles = ['Web Developer', 'WordPress Developer', 'Speed Optimizer'];
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (typedRole && !prefersReducedMotion) {
-      let roleIdx = 0;
-      let charIdx = roles[0].length;
-      let deleting = false;
-
-      function tickTyping() {
-        const current = roles[roleIdx];
-        if (!deleting) {
-          charIdx++;
-          typedRole.textContent = current.slice(0, charIdx);
-          if (charIdx === current.length) {
-            deleting = true;
-            setTimeout(tickTyping, 1600);
-            return;
-          }
-          setTimeout(tickTyping, 95);
-        } else {
-          charIdx--;
-          typedRole.textContent = current.slice(0, charIdx);
-          if (charIdx === 0) {
-            deleting = false;
-            roleIdx = (roleIdx + 1) % roles.length;
-            setTimeout(tickTyping, 320);
-            return;
-          }
-          setTimeout(tickTyping, 55);
-        }
-      }
-
-      setTimeout(() => {
-        deleting = true;
-        tickTyping();
-      }, 1600);
-    }
-
-    const header = document.getElementById('header');
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
-    const navItems = [...document.querySelectorAll('.nav-links a')];
-    const setIcon = open => { menuToggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>'; };
-    const closeMenu = () => { navLinks.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); setIcon(false); };
-
-    menuToggle.addEventListener('click', () => {
-      const opened = navLinks.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(opened));
-      setIcon(opened);
-    });
-    navItems.forEach(link => link.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-    document.addEventListener('click', e => { if (!header.contains(e.target)) closeMenu(); });
-
-    const photo = document.getElementById('profilePhoto');
-    const photoWrap = document.getElementById('photoWrap');
-    function photoFailed() {
-      if (photo.dataset.fallback && !photo.dataset.tried) {
-        photo.dataset.tried = '1';
-        photo.src = photo.dataset.fallback;
-      } else {
-        photo.remove();
-        photoWrap.classList.add('no-photo');
-      }
-    }
-    photo.addEventListener('error', photoFailed);
-    if (photo.complete && photo.naturalWidth === 0) photoFailed();
-
-    const cleanup = el => el.classList.remove('reveal', 'visible', 'left', 'right', 'delay-1', 'delay-2');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        el.classList.add('visible');
-        observer.unobserve(el);
-        const done = () => cleanup(el);
-        el.addEventListener('transitionend', e => { if (e.target === el && e.propertyName === 'opacity') done(); }, { once: true });
-        setTimeout(done, 1400);
-      });
-    }, { threshold: 0.14 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    const sections = [...document.querySelectorAll('main section[id]')];
-    function setActive(id) { navItems.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id)); }
-    function onScroll() {
-      header.classList.toggle('scrolled', window.scrollY > 25);
-      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-      if (atBottom) { setActive(sections[sections.length - 1].id); return; }
-      let current = sections[0].id;
-      sections.forEach(s => { if (s.getBoundingClientRect().top <= window.innerHeight * 0.4) current = s.id; });
-      setActive(current);
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    document.querySelectorAll('.to-contact').forEach(a => a.addEventListener('click', () => {
-      setTimeout(() => document.querySelector('#contactForm [name="name"]').focus({ preventScroll: true }), 700);
-    }));
-
-    /* Open WhatsApp with pre-filled message on submit */
-    const WHATSAPP_PHONE = '923099485193';
-    const form = document.getElementById('contactForm');
-    const note = document.getElementById('formNote');
-    const sendBtn = document.getElementById('sendBtn');
-
-    if (note) {
-      note.textContent = 'Clicking Send Message opens WhatsApp with your message ready to send.';
-    }
-
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-
-      const d = new FormData(form);
-      const name = String(d.get('name') || '').trim();
-      const email = String(d.get('email') || '').trim();
-      const subject = String(d.get('subject') || '').trim();
-      const message = String(d.get('message') || '').trim();
-
-      const text = [
-        'Hello Muhammad Bilal, I have a message from your portfolio:',
-        '',
-        'Name: ' + name,
-        'Email: ' + email,
-        'Subject: ' + subject,
-        'Message: ' + message
-      ].join('\n');
-
-      const waUrl = 'https://wa.me/' + WHATSAPP_PHONE + '?text=' + encodeURIComponent(text);
-      const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
-
-      sendBtn.disabled = true;
-      sendBtn.innerHTML = 'Opening WhatsApp... <i class="fa-brands fa-whatsapp"></i>';
-      note.className = 'form-note success';
-      note.textContent = win
-        ? 'WhatsApp opened with your message pre-filled. Tap Send in WhatsApp to deliver it.'
-        : 'Pop-up blocked. Opening WhatsApp now...';
-
-      if (!win) {
-        window.location.href = waUrl;
-      }
-
-      form.reset();
-      setTimeout(() => {
-        sendBtn.disabled = false;
-        sendBtn.innerHTML = 'Send Message <i class="fa-regular fa-paper-plane"></i>';
-      }, 1500);
-    });
-  </script>
-</body>
-</html>
+        <div class="section-heading reveal"><div class="eyebrow">Get in touch</div><h2>Contact <span class="accent">Me</span>
