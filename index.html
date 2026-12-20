@@ -137,7 +137,7 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="photo-wrap reveal left" id="photoWrap">
-          <img class="profile-photo" id="profilePhoto" src="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEbJZsG5u9F_HYls6HYevMHrnl79oxLZnCueXv2jEtmcCSQ73Kik5XHzcDbPGvh9EgPnyzeCMF-jH80E7dnj0qT&_nc_ohc=OthW4tnFXgQQ7kNvwF9i5Jn&_nc_oc=AdpO3oEDXnLQvFOZf5VcGA-WFnVohxLeGzQVUTM6HNLa_Vk-DX42RWNW5A5_Ip8cK7A&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=kq1IqWYJ4h5qApIpc3dSeA&_nc_ss=7b2a8&oh=00_AQTkQtSql6T2TWmAw6_P_rrE3G6fxBPEfjLSNOrvAqXlbA&oe=6B0615E0" data-fallback="photo.jpg" alt="Portrait of Muhammad Bilal" referrerpolicy="no-referrer" width="360" height="419">
+          <img class="profile-photo" id="profilePhoto" src="./photo.jpg" alt="Portrait of Muhammad Bilal" width="360" height="419">
           <div class="initials" aria-hidden="true">MB</div>
         </div>
         <div class="hero-copy reveal right">
@@ -338,13 +338,8 @@
     const photo = document.getElementById('profilePhoto');
     const photoWrap = document.getElementById('photoWrap');
     function photoFailed() {
-      if (photo.dataset.fallback && !photo.dataset.tried) {
-        photo.dataset.tried = '1';
-        photo.src = photo.dataset.fallback;
-      } else {
-        photo.remove();
-        photoWrap.classList.add('no-photo');
-      }
+      photo.style.display = 'none';
+      photoWrap.classList.add('no-photo');
     }
     photo.addEventListener('error', photoFailed);
     if (photo.complete && photo.naturalWidth === 0) photoFailed();
@@ -437,7 +432,3 @@
   </script>
 </body>
 </html>
-
-
-
-Why developer image not showing
