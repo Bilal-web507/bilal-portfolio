@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0d1423" />
-  <meta name="description" content="Muhammad Bilal, Web Developer skilled in HTML, CSS, JavaScript, WordPress, PHP and website speed optimization." />
+  <meta name="description" content="Muhammad Bilal, Web Developer skilled in HTML, CSS, JavaScript, React, WordPress, PHP and website speed optimization." />
   <title>Muhammad Bilal | Web Developer</title>
   <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -143,7 +143,7 @@
         <div class="hero-copy reveal right">
           <div class="eyebrow">Hello, I'm Muhammad Bilal</div>
           <h1>I'm a <span class="accent" id="typedRole">Web Developer</span><span class="typed-cursor" aria-hidden="true">|</span></h1>
-          <p>I build responsive, user-friendly websites using HTML, CSS, JavaScript, WordPress and PHP. I also focus on improving website speed and performance.</p>
+          <p>I build responsive, user-friendly websites using HTML, CSS, JavaScript, React, WordPress and PHP. I also focus on improving website speed and performance.</p>
           <div class="actions">
             <a class="btn" href="./Muhammad_Bilal_Javed_Resume.pdf" download="Muhammad_Bilal_Javed_Resume.pdf"><i class="fa-solid fa-download"></i> Download CV</a>
             <a class="btn btn-outline" href="#contact">Contact Me <i class="fa-solid fa-arrow-right"></i></a>
@@ -165,7 +165,7 @@
             <p>I'm Muhammad Bilal, a web developer with 2 years and 7 months of experience as a Website QA Tester. I enjoy building clean, responsive websites that are easy to use and work smoothly across devices.</p>
             <ul class="about-points">
               <li><i class="fa-solid fa-caret-right"></i><span>Build responsive interfaces with HTML and CSS.</span></li>
-              <li><i class="fa-solid fa-caret-right"></i><span>Add interactive functionality using JavaScript.</span></li>
+              <li><i class="fa-solid fa-caret-right"></i><span>Build interactive, component-based interfaces using JavaScript and React.</span></li>
               <li><i class="fa-solid fa-caret-right"></i><span>Create and manage websites with WordPress and PHP.</span></li>
               <li><i class="fa-solid fa-caret-right"></i><span>Improve loading speed and overall website performance.</span></li>
             </ul>
@@ -180,7 +180,7 @@
                 <div>&nbsp;&nbsp;role: <span class="green">'Web Developer'</span>,</div>
                 <div>&nbsp;&nbsp;skills: [</div>
                 <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="blue">'HTML'</span>, <span class="blue">'CSS'</span>, <span class="blue">'JavaScript'</span>,</div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="blue">'WordPress'</span>, <span class="blue">'PHP'</span></div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="blue">'React'</span>, <span class="blue">'WordPress'</span>, <span class="blue">'PHP'</span></div>
                 <div>&nbsp;&nbsp;]</div><div>};</div>
                 <div><span class="pink">console</span>.log(developer); <span class="green">// Let's build!</span></div>
               </div>
@@ -208,6 +208,11 @@
             <div class="skill-icon" style="color:#f7df1e"><i class="fa-brands fa-js"></i></div>
             <h3>JavaScript</h3>
             <p>Interactive features and dynamic user experiences.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon" style="color:#61dafb"><i class="fa-brands fa-react"></i></div>
+            <h3>React</h3>
+            <p>Reusable UI components and interactive front-end applications.</p>
           </article>
           <article class="skill-card reveal">
             <div class="skill-icon" style="color:#21759b"><i class="fa-brands fa-wordpress"></i></div>
@@ -282,7 +287,7 @@
 
   <script>
     const typedRole = document.getElementById('typedRole');
-    const roles = ['Web Developer', 'WordPress Developer', 'Speed Optimizer'];
+    const roles = ['Web Developer', 'React Developer', 'WordPress Developer', 'Speed Optimizer'];
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (typedRole && !prefersReducedMotion) {
       let roleIdx = 0;
