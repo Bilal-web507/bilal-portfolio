@@ -38,7 +38,7 @@
     .photo-wrap:before,.photo-wrap:after{content:"";position:absolute;inset:0;border-radius:12px;z-index:-1}
     .photo-wrap:before{background:linear-gradient(135deg,#16c7f0,#0877d1);transform:rotate(10deg);box-shadow:var(--shadow);animation:floatCard 6s ease-in-out infinite}
     .photo-wrap:after{inset:12px -13px -12px 13px;border:2px solid rgba(23,200,232,.55);transform:rotate(-5deg);filter:drop-shadow(0 0 12px rgba(8,168,201,.35))}
-    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:12px;display:block;box-shadow:0 20px 55px rgba(0,0,0,.35)}
+    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 30%;border-radius:12px;display:block;box-shadow:0 20px 55px rgba(0,0,0,.35)}
     .initials{display:none;width:100%;height:100%;place-items:center;border-radius:12px;background:linear-gradient(135deg,#183c58,#08a8c9);font-size:4.5rem;font-weight:800;letter-spacing:-.04em}
     .photo-wrap.no-photo .initials{display:grid}
     .eyebrow{color:var(--cyan2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:15px}
@@ -137,16 +137,7 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="photo-wrap reveal left" id="photoWrap">
-          <img
-            class="profile-photo"
-            id="profilePhoto"
-            src="./photo.jpg"
-            data-fallback="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHG28Luo_sIN5qUNu-FreQnrnl79oxLZnCueXv2jEtmcI7vyEEFJaJxHM-Pxgt3RiMfqcgB95mfxHTwBCQ6j7fi&_nc_ohc=2lcHyq97ZlUQ7kNvwH2-IZZ&_nc_oc=AdpO472vO4pTpa_cbZ7jkTSkVZf9dbdI3oGqay1M5cJdl3bnC1bN5IaEg95e2arZwOY&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=X-om52DAJ47c4cb5fO1sFA&_nc_ss=7b3a8&oh=00_AQVT3wg8QM-WheUnP1Z5EM1zEyJkcUOk1ro_zFpDdveagw&oe=6B2DA2E0"
-            alt="Portrait of Muhammad Bilal"
-            referrerpolicy="no-referrer"
-            width="360"
-            height="419"
-          >
+          <img class="profile-photo" id="profilePhoto" src="https://scontent.flhe44-1.fna.fbcdn.net/v/t39.30808-6/914068505_122327031524195614_2191786437165771302_n.jpg?stp=dst-jpg_tt6&cstp=mx703x923&ctp=p526x296&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEbJZsG5u9F_HYls6HYevMHrnl79oxLZnCueXv2jEtmcCSQ73Kik5XHzcDbPGvh9EgPnyzeCMF-jH80E7dnj0qT&_nc_ohc=OthW4tnFXgQQ7kNvwF9i5Jn&_nc_oc=AdpO3oEDXnLQvFOZf5VcGA-WFnVohxLeGzQVUTM6HNLa_Vk-DX42RWNW5A5_Ip8cK7A&_nc_zt=23&_nc_ht=scontent.flhe44-1.fna&_nc_gid=kq1IqWYJ4h5qApIpc3dSeA&_nc_ss=7b2a8&oh=00_AQTkQtSql6T2TWmAw6_P_rrE3G6fxBPEfjLSNOrvAqXlbA&oe=6B0615E0" data-fallback="photo.jpg" alt="Portrait of Muhammad Bilal" referrerpolicy="no-referrer" width="360" height="419">
           <div class="initials" aria-hidden="true">MB</div>
         </div>
         <div class="hero-copy reveal right">
@@ -264,4 +255,5 @@
 
     <section id="contact">
       <div class="container">
-        <div class="section-heading reveal"><div class="eyebrow">Get in touch</div><h2>Contact <span class="accent">Me</span>
+        <div class="section-heading reveal"><div class="eyebrow">Get in touch</div><h2>Contact <span class="accent">Me</span></h2><p>Have a question or an opportunity? I'd be happy to hear from you.</p></div>
+        <div class="conta
